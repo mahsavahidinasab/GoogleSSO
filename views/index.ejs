@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My App</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <% if (user) { %>
+
+    <h1>Welcome back, <%= user.displayName %>!</h1>
+
+    <a href="/dashboard">Go to Dashboard</a>
+    <br><br>
+    <a href="/logout">Logout</a>
+
+<% } else { %>
+
+    <h1>My App</h1>
+
+    <a href="/auth/google">
+        Sign in with Google
+    </a>
+
+<% } %>
+
+      
+  </div>
+
+</body>
+</html>
